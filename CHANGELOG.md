@@ -14,7 +14,8 @@ historical version resets.
 The [public release](https://github.com/nxus-SYSTEMS/nxusKit/releases/tag/sdk-v2.0.0)
 includes Community Edition source and SDK bundles for Linux x86_64, macOS ARM64,
 and Windows x86_64. Community Edition runs from the bundle without a license.
-Pro Solver requires a valid v2 Pro entitlement. New Pro purchases remain paused.
+Pro Solver requires a valid v2 Pro entitlement. See
+[Pricing](https://nxus.systems/pricing) for current purchase availability.
 
 ### Workflow and streaming
 
