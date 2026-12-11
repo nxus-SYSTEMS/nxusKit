@@ -23,9 +23,9 @@ is not a substitute for the selected native bundle.
 
 ## Commercial terms and runtime validity
 
-New Pro purchases remain paused. Existing paid rights continue under
-their applicable terms. Use the current release notes for purchase
-availability and pricing.
+[nxusKit Pro Developer v2](https://nxus.systems/pricing) is $29 once.
+See the [v2.0.0 installation guide](https://docs.nxus.systems/sdk/v2-0-0/) for
+purchase terms and activation. Existing paid rights retain their terms.
 
 Runtime validity and maintenance/support are separate. Strict deployment-v2
 tokens carry `sdk_release_line`; line 2 covers the v2 major line. Developer-token

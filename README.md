@@ -16,8 +16,10 @@ actual compiler identities; this declaration does not rebuild or requalify them.
 
 **[Documentation](https://docs.nxus.systems/nxuskit/)** · **[Getting Started](https://docs.nxus.systems/nxuskit/getting-started/installation/)** · **[Examples Docs](https://docs.nxus.systems/nxuskit/examples/)** · **[Examples Repo](https://github.com/nxus-SYSTEMS/nxusKit-examples)** · **[Website](https://nxus.systems)**
 
-> **v2.0.0 availability:** Community Edition works without an SDK license. New Pro
-> purchases remain paused.
+> **v2.0.0 availability:** Community Edition works without an SDK license.
+> [nxusKit Pro Developer v2](https://nxus.systems/pricing) is $29 once.
+> See the [v2.0.0 installation guide](https://docs.nxus.systems/sdk/v2-0-0/)
+> for purchase terms and activation.
 
 ---
 

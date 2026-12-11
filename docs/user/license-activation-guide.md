@@ -189,9 +189,10 @@ Licensing evidence, not this SDK source inspection.
 
 #### Activation for an eligible existing purchase
 
-New Pro purchases are paused during the SDK rollout. CE needs neither login
-nor activation. If My Products provides a compatible activation key for an
-eligible existing purchase, use it with the downloaded SDK:
+[nxusKit Pro Developer v2](https://nxus.systems/pricing) is $29 once.
+CE needs neither login nor activation. If
+[My Products](https://nxus.systems/my/products) provides a compatible activation
+key for an eligible purchase, use it with the downloaded SDK:
 
 ```bash
 nxuskit-cli license activate --key "$NXUSKIT_PURCHASE_ID" --accept-eula --json
