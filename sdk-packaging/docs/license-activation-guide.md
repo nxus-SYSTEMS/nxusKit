@@ -2,15 +2,25 @@
 
 ## Overview
 
-nxusKit Pro features require a valid license token. This guide covers the
-full lifecycle: authentication, activation, deployment, renewal, and
-deactivation.
+[nxusKit Pro Developer Perpetual v2](https://nxus.systems/pricing) is available
+for **$29 USD one time** in supported markets. Checkout shows applicable tax.
+Community Edition does not need an SDK license, sign-in, or activation.
+
+The initial supported Pro capability in SDK v2.0.0 is Solver. To use it, you
+need a compatible SDK bundle and a valid entitlement that authorizes Solver.
+Buying a Developer license does not make every compiled Pro feature available
+or supported. See the [tier guide](https://docs.nxus.systems/nxuskit/concepts/tier-system/)
+for the support boundary.
 
 ## Quick Start
 
-These are shipped command contracts, not a claim that a purchaser activation
-journey has been qualified. Live purchase/portal activation and Pro operations
-require their separate tested service and entitlement inputs.
+Use the CLI from your [v2.0.0 SDK bundle](https://docs.nxus.systems/sdk/v2-0-0/).
+Sign in through the browser with the account that made the purchase. In
+[My Products](https://nxus.systems/my/products), find the Purchase ID /
+Activation Key for that purchase. Set `NXUSKIT_PURCHASE_ID` privately to that
+value. Read the [EULA](https://nxus.systems/legal/eula) before passing
+`--accept-eula`. After activation, check that the locally cached license is
+valid, then verify the entitled Solver operation separately.
 
 ```bash
 # 1. Authenticate with your nxus.systems account
@@ -182,26 +192,20 @@ License stored at: ~/.nxuskit/license.token
 ```
 
 The returned token is stored locally; status and Pro-gated operations perform
-local validation. **Activation uses an extended 30s client timeout
-(`EXTENDED_TIMEOUT_SECS = 30`)** to absorb production cold-starts; the
-service/proxy timeout and real purchaser availability require separate
-Licensing evidence, not this SDK source inspection.
+local validation.
 
 #### Activation for an eligible existing purchase
 
-[nxusKit Pro Developer v2](https://nxus.systems/pricing) is $29 once.
-CE needs neither login nor activation. If
-[My Products](https://nxus.systems/my/products) provides a compatible activation
+If [My Products](https://nxus.systems/my/products) provides a compatible activation
 key for an eligible purchase, use it with the downloaded SDK:
 
 ```bash
 nxuskit-cli license activate --key "$NXUSKIT_PURCHASE_ID" --accept-eula --json
 ```
 
-The storefront's current issued family, seat limits and subscription terms
-must be verified with Licensing/Website. SDK support for `developer` and the
-legacy/fixture `real_purchase` family does not itself prove issuer behavior.
-Customer shipping/runtime use belongs to the separate `deployment` token flow.
+See [Pricing](https://nxus.systems/pricing) and your purchase terms for the
+current Developer offer. Developer activation does not issue a deployment
+token for shipping an application to customers.
 `leased` tokens are designed for CI/automation where revocation control matters. Re-activate before the issued `exp`; an offline
 validator cannot observe a later server-side revocation by itself.
 
@@ -238,8 +242,8 @@ The explicit refresh command is `license sync --json`, not `license refresh`.
 With a valid compatible token and a binary containing the intended Pro feature,
 verify Solver separately. The initial supported Pro launch capability is Solver;
 other compiled domains are not initial launch support promises. This command
-requires a real compatible entitlement and your problem file; it is not a
-credential-free status probe or a completed purchaser walkthrough:
+requires a compatible entitlement that authorizes Solver and your problem
+file:
 
 ```bash
 nxuskit-cli solver solve --input "$NXUSKIT_SOLVER_PROBLEM" --format json
